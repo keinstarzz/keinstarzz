@@ -16,12 +16,9 @@ has to be right.
 
 ### Currently building
 
-| Project | What it is | Stack |
-|---|---|---|
-| **haname** | Cold outreach that sounds like you — drafts, not spam | Next.js, TypeScript, shadcn |
-| **ATHAR LIS** | Laboratory information system, e-invoicing integrated | .NET 9, EF Core, SQL Server, TanStack |
+**haname** — cold outreach that sounds like you. Drafts, not spam.
 
-Both are private while they're in progress — happy to walk through either on request.
+Built with Next.js, TypeScript and shadcn. Private while it's in progress.
 
 ### Stack
 
